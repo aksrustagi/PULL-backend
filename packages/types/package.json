@@ -21,6 +21,6 @@
   },
   "devDependencies": {
     "@pull/config": "workspace:*",
-    "typescript": "^5.4.0"
+    "typescript": "^6.0.3"
   }
 }

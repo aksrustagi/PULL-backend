@@ -11,10 +11,10 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@hono/swagger-ui": "^0.5.3",
+    "@hono/swagger-ui": "^0.6.1",
     "@hono/trpc-server": "^0.4.2",
     "@hono/zod-openapi": "^1.2.0",
-    "@hono/zod-validator": "^0.7.6",
+    "@hono/zod-validator": "^0.8.0",
     "@pull/core": "workspace:*",
     "@pull/db": "workspace:*",
     "@pull/types": "workspace:*",
@@ -33,6 +33,6 @@
     "@pull/config": "workspace:*",
     "@types/bcryptjs": "^3.0.0",
     "@types/bun": "^1.0.0",
-    "typescript": "^5.4.0"
+    "typescript": "^6.0.3"
   }
 }
